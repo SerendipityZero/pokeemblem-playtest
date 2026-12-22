@@ -1,0 +1,282 @@
+{
+    "red_normal":  {
+                       "file":  "assets/overworld/red_normal.png",
+                       "width":  144,
+                       "height":  32,
+                       "frameW":  16,
+                       "frameH":  32,
+                       "frames":  9
+                   },
+    "red_fish":  {
+                     "file":  "assets/overworld/red_fish.png",
+                     "width":  384,
+                     "height":  32,
+                     "frameW":  32,
+                     "frameH":  32,
+                     "frames":  12
+                 },
+    "red_surf_run":  {
+                         "file":  "assets/overworld/red_surf_run.png",
+                         "width":  224,
+                         "height":  32,
+                         "frameW":  16,
+                         "frameH":  32,
+                         "frames":  14
+                     },
+    "red_bike":  {
+                     "file":  "assets/overworld/red_bike.png",
+                     "width":  288,
+                     "height":  32,
+                     "frameW":  32,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "red_surf":  {
+                     "file":  "assets/overworld/red_surf.png",
+                     "width":  288,
+                     "height":  32,
+                     "frameW":  32,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "red_item":  {
+                     "file":  "assets/overworld/red_item.png",
+                     "width":  144,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "leaf_normal":  {
+                        "file":  "assets/overworld/leaf_normal.png",
+                        "width":  144,
+                        "height":  32,
+                        "frameW":  16,
+                        "frameH":  32,
+                        "frames":  9
+                    },
+    "green_normal":  {
+                         "file":  "assets/overworld/green_normal.png",
+                         "width":  144,
+                         "height":  32,
+                         "frameW":  16,
+                         "frameH":  32,
+                         "frames":  9
+                     },
+    "leaf_fish":  {
+                      "file":  "assets/overworld/leaf_fish.png",
+                      "width":  384,
+                      "height":  32,
+                      "frameW":  32,
+                      "frameH":  32,
+                      "frames":  12
+                  },
+    "green_fish":  {
+                       "file":  "assets/overworld/green_fish.png",
+                       "width":  384,
+                       "height":  32,
+                       "frameW":  32,
+                       "frameH":  32,
+                       "frames":  12
+                   },
+    "leaf_surf_run":  {
+                          "file":  "assets/overworld/leaf_surf_run.png",
+                          "width":  224,
+                          "height":  32,
+                          "frameW":  16,
+                          "frameH":  32,
+                          "frames":  14
+                      },
+    "prof_oak":  {
+                     "file":  "assets/overworld/prof_oak.png",
+                     "width":  144,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "mom":  {
+                "file":  "assets/overworld/mom.png",
+                "width":  48,
+                "height":  32,
+                "frameW":  16,
+                "frameH":  32,
+                "frames":  3
+            },
+    "blue":  {
+                 "file":  "assets/overworld/blue.png",
+                 "width":  144,
+                 "height":  32,
+                 "frameW":  16,
+                 "frameH":  32,
+                 "frames":  9
+             },
+    "nurse":  {
+                  "file":  "assets/overworld/nurse.png",
+                  "width":  64,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  4
+              },
+    "clerk":  {
+                  "file":  "assets/overworld/clerk.png",
+                  "width":  144,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  9
+              },
+    "black_belt":  {
+                       "file":  "assets/overworld/black_belt.png",
+                       "width":  160,
+                       "height":  32,
+                       "frameW":  16,
+                       "frameH":  32,
+                       "frames":  10
+                   },
+    "fisher":  {
+                   "file":  "assets/overworld/fisher.png",
+                   "width":  160,
+                   "height":  32,
+                   "frameW":  16,
+                   "frameH":  32,
+                   "frames":  10
+               },
+    "lass":  {
+                 "file":  "assets/overworld/lass.png",
+                 "width":  160,
+                 "height":  32,
+                 "frameW":  16,
+                 "frameH":  32,
+                 "frames":  10
+             },
+    "bug_catcher":  {
+                        "file":  "assets/overworld/bug_catcher.png",
+                        "width":  160,
+                        "height":  32,
+                        "frameW":  16,
+                        "frameH":  32,
+                        "frames":  10
+                    },
+    "youngster":  {
+                      "file":  "assets/overworld/youngster.png",
+                      "width":  160,
+                      "height":  32,
+                      "frameW":  16,
+                      "frameH":  32,
+                      "frames":  10
+                  },
+    "hiker":  {
+                  "file":  "assets/overworld/hiker.png",
+                  "width":  160,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  10
+              },
+    "scientist":  {
+                      "file":  "assets/overworld/scientist.png",
+                      "width":  160,
+                      "height":  32,
+                      "frameW":  16,
+                      "frameH":  32,
+                      "frames":  10
+                  },
+    "old_man_1":  {
+                      "file":  "assets/overworld/old_man_1.png",
+                      "width":  160,
+                      "height":  32,
+                      "frameW":  16,
+                      "frameH":  32,
+                      "frames":  10
+                  },
+    "brock":  {
+                  "file":  "assets/overworld/brock.png",
+                  "width":  48,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  3
+              },
+    "misty":  {
+                  "file":  "assets/overworld/misty.png",
+                  "width":  48,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  3
+              },
+    "lt_surge":  {
+                     "file":  "assets/overworld/lt_surge.png",
+                     "width":  48,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  3
+                 },
+    "erika":  {
+                  "file":  "assets/overworld/erika.png",
+                  "width":  48,
+                  "height":  32,
+                  "frameW":  16,
+                  "frameH":  32,
+                  "frames":  3
+              },
+    "rocket_m":  {
+                     "file":  "assets/overworld/rocket_m.png",
+                     "width":  144,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "rocket_f":  {
+                     "file":  "assets/overworld/rocket_f.png",
+                     "width":  144,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "giovanni":  {
+                     "file":  "assets/overworld/giovanni.png",
+                     "width":  144,
+                     "height":  32,
+                     "frameW":  16,
+                     "frameH":  32,
+                     "frames":  9
+                 },
+    "gentleman":  {
+                      "file":  "assets/overworld/gentleman.png",
+                      "width":  160,
+                      "height":  32,
+                      "frameW":  16,
+                      "frameH":  32,
+                      "frames":  10
+                  },
+    "sailor":  {
+                   "file":  "assets/overworld/sailor.png",
+                   "width":  160,
+                   "height":  32,
+                   "frameW":  16,
+                   "frameH":  32,
+                   "frames":  10
+               },
+    "bill":  {
+                 "file":  "assets/overworld/bill.png",
+                 "width":  144,
+                 "height":  32,
+                 "frameW":  16,
+                 "frameH":  32,
+                 "frames":  9
+             },
+    "gym_guy":  {
+                    "file":  "assets/overworld/gym_guy.png",
+                    "width":  144,
+                    "height":  32,
+                    "frameW":  16,
+                    "frameH":  32,
+                    "frames":  9
+                }
+}

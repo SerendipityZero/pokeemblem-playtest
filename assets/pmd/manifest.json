@@ -1,0 +1,3976 @@
+{
+  "bulbasaur": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/bulbasaur/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 3,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          6,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/bulbasaur/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "ivysaur": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/ivysaur/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          12,
+          12,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/ivysaur/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "venusaur": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/venusaur/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          16,
+          12,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/venusaur/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          16,
+          8,
+          16
+        ]
+      }
+    }
+  },
+  "venusaur_mega": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {}
+  },
+  "charmander": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/charmander/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          8,
+          8,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/charmander/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          8,
+          6,
+          8
+        ]
+      }
+    }
+  },
+  "charmeleon": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/charmeleon/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          3,
+          3,
+          3,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/charmeleon/Walk-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "charizard": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/charizard/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/charizard/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "charizard_megax": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/charizard_megax/Idle-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          15,
+          15,
+          15,
+          15
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/charizard_megax/Walk-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "squirtle": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/squirtle/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          2,
+          2,
+          4,
+          4,
+          4,
+          2,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/squirtle/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          8,
+          12,
+          8
+        ]
+      }
+    }
+  },
+  "wartortle": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/wartortle/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          2,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/wartortle/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "blastoise": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/blastoise/Idle-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          32,
+          12,
+          4,
+          4,
+          4,
+          4,
+          4,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/blastoise/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          14,
+          8,
+          14
+        ]
+      }
+    }
+  },
+  "blastoise_mega": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {}
+  },
+  "caterpie": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/caterpie/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4,
+          10,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/caterpie/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 3,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  },
+  "metapod": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/metapod/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          14,
+          10,
+          14
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/metapod/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "butterfree": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/butterfree/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/butterfree/Walk-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 12,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 6,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "pidgey": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/pidgey/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/pidgey/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "pidgeotto": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/pidgeotto/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          4,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/pidgeotto/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          10,
+          6,
+          10
+        ]
+      }
+    }
+  },
+  "pidgeot": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/pidgeot/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          4,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/pidgeot/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      }
+    }
+  },
+  "rattata": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/rattata/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/rattata/Walk-Anim.png",
+        "fw": 48,
+        "fh": 40,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "raticate": {
+    "shadowSize": 1,
+    "portraits": [
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/raticate/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          6,
+          3,
+          4,
+          3,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/raticate/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          6,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "spearow": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/spearow/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/spearow/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          3,
+          4,
+          3,
+          2
+        ]
+      }
+    }
+  },
+  "fearow": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/fearow/Idle-Anim.png",
+        "fw": 40,
+        "fh": 72,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          20,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/fearow/Walk-Anim.png",
+        "fw": 40,
+        "fh": 64,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          5,
+          6,
+          4,
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "pikachu": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/pikachu/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          3,
+          3,
+          3,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/pikachu/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "raichu": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/raichu/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          4,
+          4,
+          4,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/raichu/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "sandshrew": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/sandshrew/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          2,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/sandshrew/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          10,
+          6,
+          10
+        ]
+      }
+    }
+  },
+  "sandslash": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/sandslash/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          25,
+          10,
+          25,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/sandslash/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "nidoran_m": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/nidoran_m/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/nidoran_m/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          5,
+          6,
+          6,
+          4
+        ]
+      }
+    }
+  },
+  "nidorino": {
+    "shadowSize": 2,
+    "portraits": [
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/nidorino/Idle-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/nidorino/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          12,
+          6,
+          12
+        ]
+      }
+    }
+  },
+  "nidoking": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/nidoking/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          35,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/nidoking/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          14,
+          8,
+          14
+        ]
+      }
+    }
+  },
+  "clefairy": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/clefairy/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          3,
+          4,
+          5,
+          4,
+          3
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/clefairy/Walk-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          4,
+          8,
+          4,
+          8,
+          4,
+          8,
+          4
+        ]
+      }
+    }
+  },
+  "clefable": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/clefable/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/clefable/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          6,
+          6,
+          6,
+          8,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "vulpix": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/vulpix/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          12,
+          20,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/vulpix/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          4,
+          4,
+          4,
+          6
+        ]
+      }
+    }
+  },
+  "ninetales": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/ninetales/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/ninetales/Idle-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 14,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 7,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10
+        ]
+      }
+    }
+  },
+  "jigglypuff": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/jigglypuff/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          4,
+          4,
+          4,
+          6
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/jigglypuff/Idle-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          25,
+          8,
+          15,
+          8,
+          15
+        ]
+      }
+    }
+  },
+  "wigglytuff": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/wigglytuff/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/wigglytuff/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          6,
+          4
+        ]
+      }
+    }
+  },
+  "zubat": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/zubat/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/zubat/Walk-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "golbat": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/golbat/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/golbat/Walk-Anim.png",
+        "fw": 40,
+        "fh": 64,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "oddish": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/oddish/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/oddish/Walk-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          4,
+          8,
+          6,
+          8,
+          4,
+          8,
+          6
+        ]
+      }
+    }
+  },
+  "gloom": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/gloom/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/gloom/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          8,
+          6,
+          8
+        ]
+      }
+    }
+  },
+  "vileplume": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/vileplume/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/vileplume/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 12,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 6,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          3,
+          3,
+          8,
+          3,
+          3,
+          30,
+          3,
+          3,
+          8,
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "diglett": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/diglett/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 3,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/diglett/Idle-Anim.png",
+        "fw": 24,
+        "fh": 24,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          16,
+          16
+        ]
+      }
+    }
+  },
+  "dugtrio": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/dugtrio/Walk-Anim.png",
+        "fw": 56,
+        "fh": 48,
+        "cols": 3,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/dugtrio/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          16
+        ]
+      }
+    }
+  },
+  "meowth": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/meowth/Walk-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          10,
+          6,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/meowth/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    }
+  },
+  "persian": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/persian/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/persian/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 1,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 0,
+        "returnFrame": -1,
+        "durations": [
+          8
+        ]
+      }
+    }
+  },
+  "psyduck": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/psyduck/Walk-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/psyduck/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          16,
+          20,
+          16,
+          20
+        ]
+      }
+    }
+  },
+  "golduck": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/golduck/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/golduck/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          20,
+          40,
+          20
+        ]
+      }
+    }
+  },
+  "mankey": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Happy",
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/mankey/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/mankey/Walk-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          4,
+          4,
+          4,
+          8,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "primeape": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/primeape/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          22,
+          4,
+          6,
+          4,
+          22,
+          4,
+          6,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/primeape/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          8,
+          6,
+          8
+        ]
+      }
+    }
+  },
+  "growlithe": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/growlithe/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 3,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/growlithe/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          8,
+          6,
+          8
+        ]
+      }
+    }
+  },
+  "arcanine": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/arcanine/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 1,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 0,
+        "returnFrame": -1,
+        "durations": [
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/arcanine/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "poliwag": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/poliwag/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/poliwag/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          30,
+          8,
+          6,
+          6,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "poliwhirl": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/poliwhirl/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/poliwhirl/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          4,
+          4,
+          2
+        ]
+      }
+    }
+  },
+  "poliwrath": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/poliwrath/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/poliwrath/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          4,
+          2
+        ]
+      }
+    }
+  },
+  "abra": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/abra/Idle-Anim.png",
+        "fw": 24,
+        "fh": 48,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          24,
+          8,
+          8,
+          24,
+          8,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/abra/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10,
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "kadabra": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/kadabra/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 9,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/kadabra/Walk-Anim.png",
+        "fw": 40,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      }
+    }
+  },
+  "alakazam": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/alakazam/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/alakazam/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      }
+    }
+  },
+  "machop": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/machop/Idle-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/machop/Walk-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "machoke": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/machoke/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/machoke/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "machamp": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/machamp/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/machamp/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "geodude": {
+    "shadowSize": 1,
+    "portraits": [
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/geodude/Idle-Anim.png",
+        "fw": 32,
+        "fh": 24,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/geodude/Walk-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "graveler": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/graveler/Idle-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 14,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 7,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/graveler/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          10,
+          6,
+          10
+        ]
+      }
+    }
+  },
+  "ponyta": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/ponyta/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 14,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 7,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/ponyta/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "rapidash": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/rapidash/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 14,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 7,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/rapidash/Walk-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "magnemite": {
+    "shadowSize": 0,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/magnemite/Idle-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          14,
+          10,
+          14
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/magnemite/Walk-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          6,
+          6,
+          8,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "magneton": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/magneton/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/magneton/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          14,
+          10,
+          14,
+          10
+        ]
+      }
+    }
+  },
+  "gastly": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/gastly/Idle-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/gastly/Walk-Anim.png",
+        "fw": 48,
+        "fh": 64,
+        "cols": 12,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 6,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "haunter": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/haunter/Idle-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          14,
+          8,
+          14,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/haunter/Walk-Anim.png",
+        "fw": 32,
+        "fh": 56,
+        "cols": 10,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 5,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          6,
+          6,
+          10,
+          6,
+          6,
+          6,
+          6,
+          10,
+          6
+        ]
+      }
+    }
+  },
+  "gengar": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/gengar/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/gengar/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "onix": {
+    "shadowSize": 2,
+    "portraits": [
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/onix/Idle-Anim.png",
+        "fw": 96,
+        "fh": 104,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/onix/Walk-Anim.png",
+        "fw": 88,
+        "fh": 112,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          14,
+          10,
+          14
+        ]
+      }
+    }
+  },
+  "horsea": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/horsea/Walk-Anim.png",
+        "fw": 24,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/horsea/Idle-Anim.png",
+        "fw": 24,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          16,
+          8,
+          16
+        ]
+      }
+    }
+  },
+  "seadra": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/seadra/Walk-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          10,
+          8,
+          10
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/seadra/Idle-Anim.png",
+        "fw": 32,
+        "fh": 64,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          12,
+          12,
+          12,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "staryu": {
+    "shadowSize": 1,
+    "portraits": [
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/staryu/Idle-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          36,
+          10,
+          6,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/staryu/Walk-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "starmie": {
+    "shadowSize": 1,
+    "portraits": [
+      "Normal"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/starmie/Idle-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 8,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 4,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/starmie/Walk-Anim.png",
+        "fw": 24,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "scyther": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/scyther/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          10,
+          14,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/scyther/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "scyther_shiny": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/scyther_shiny/Idle-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          10,
+          14,
+          10
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/scyther_shiny/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "magikarp": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/magikarp/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          10,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/magikarp/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          2,
+          4,
+          6,
+          4,
+          2,
+          6
+        ]
+      }
+    }
+  },
+  "magikarp_shiny": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/magikarp_shiny/Idle-Anim.png",
+        "fw": 32,
+        "fh": 32,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          10,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/magikarp_shiny/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          6,
+          2,
+          4,
+          6,
+          4,
+          2,
+          6
+        ]
+      }
+    }
+  },
+  "gyarados": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/gyarados/Idle-Anim.png",
+        "fw": 72,
+        "fh": 128,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          18,
+          8,
+          18,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/gyarados/Walk-Anim.png",
+        "fw": 88,
+        "fh": 128,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          14,
+          10,
+          14
+        ]
+      }
+    }
+  },
+  "gyarados_shiny": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/gyarados_shiny/Idle-Anim.png",
+        "fw": 72,
+        "fh": 128,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          18,
+          8,
+          18,
+          8
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/gyarados_shiny/Walk-Anim.png",
+        "fw": 88,
+        "fh": 128,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          14,
+          10,
+          14
+        ]
+      }
+    }
+  },
+  "lapras": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/lapras/Idle-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          12,
+          16,
+          12
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/lapras/Walk-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          12,
+          10,
+          12
+        ]
+      }
+    }
+  },
+  "eevee": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/eevee/Idle-Anim.png",
+        "fw": 24,
+        "fh": 32,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          16,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/eevee/Walk-Anim.png",
+        "fw": 40,
+        "fh": 48,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          4,
+          4,
+          4,
+          4,
+          6,
+          2,
+          2
+        ]
+      }
+    }
+  },
+  "vaporeon": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/vaporeon/Idle-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/vaporeon/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "jolteon": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/jolteon/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 2,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 1,
+        "returnFrame": -1,
+        "durations": [
+          60,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/jolteon/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "flareon": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/flareon/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          12,
+          16,
+          12,
+          16
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/flareon/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "snorlax": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/snorlax/Idle-Anim.png",
+        "fw": 32,
+        "fh": 64,
+        "cols": 6,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          1,
+          3,
+          4,
+          3,
+          1
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/snorlax/Walk-Anim.png",
+        "fw": 32,
+        "fh": 48,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          10,
+          8,
+          10
+        ]
+      }
+    }
+  },
+  "dratini": {
+    "shadowSize": 1,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/dratini/Idle-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          20,
+          10,
+          20
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/dratini/Walk-Anim.png",
+        "fw": 32,
+        "fh": 40,
+        "cols": 5,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          10,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  },
+  "dragonair": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Walk": {
+        "file": "assets/pmd/dragonair/Walk-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          6,
+          6,
+          8,
+          6,
+          6,
+          6
+        ]
+      },
+      "Idle": {
+        "file": "assets/pmd/dragonair/Walk-Anim.png",
+        "fw": 48,
+        "fh": 56,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          6,
+          6,
+          8,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  },
+  "dragonite": {
+    "shadowSize": 2,
+    "portraits": [
+      "Angry",
+      "Determined",
+      "Happy",
+      "Normal",
+      "Pain"
+    ],
+    "anims": {
+      "Idle": {
+        "file": "assets/pmd/dragonite/Idle-Anim.png",
+        "fw": 40,
+        "fh": 64,
+        "cols": 7,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 3,
+        "returnFrame": -1,
+        "durations": [
+          40,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "Walk": {
+        "file": "assets/pmd/dragonite/Walk-Anim.png",
+        "fw": 40,
+        "fh": 56,
+        "cols": 4,
+        "rows": 8,
+        "rushFrame": -1,
+        "hitFrame": 2,
+        "returnFrame": -1,
+        "durations": [
+          8,
+          12,
+          8,
+          12
+        ]
+      }
+    }
+  }
+}
